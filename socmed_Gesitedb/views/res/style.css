@@ -1,0 +1,166 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Dec 11, 2025, 3:20:51 PM
+    Author     : L-3
+*/
+body{
+   
+    background-color: #ffeaed;
+    font-family: 'Calibri';
+
+}
+.registration-form{
+    background-color: #f48fb1;
+    padding:1em;
+    width:30%;
+    margin: 2em auto;
+}
+input{
+    display:block;
+    width: 90%;
+    margin: .5em auto;
+    padding:.5em;
+    margin-top: .1em;
+    border-radius:5px;
+    border:.1em solid ;
+}
+label{
+    font-size: .8em;
+    
+}
+input [type='submit']{
+    background-color:#ec407a;
+    color: #ec407a;
+}
+.navbar{
+    background-color: #ffeaed;
+}
+.right-nav{
+    text-align: right;
+    display:inline-block;
+    width:25%;
+    margin: 0px;
+}
+.right-nav li{
+    list-style-type: none;
+    display:inline-block;
+    padding:1em;
+}   
+.right-nav li:hover{
+    background-color: #f06292;
+}
+.right-nav li:active{
+    background-color: #adbecf;
+}
+.left-nav{
+    text-align: left;
+    display:inline-block;
+    width:65%;
+}
+.left-nav li{
+    list-style-type: none;
+    display:inline-block;
+    padding:1em;
+}   
+.left-nav li:hover{
+    background-color: #f06292;
+}
+.left-nav li:active{
+    background-color: #adbecf;
+}
+.logo{
+    background-image:url('target.png');
+    background-size:100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width:1em;
+}
+a{
+    text-decoration:none;
+    color: #00499c;
+}
+.title{
+    font-size: 1.2em;
+    font-weight:bold;
+    text-align: center;
+    color: #000025;
+}
+.alert{
+    font-size: .8em;
+    font-weight: bold;
+    text-align: center;
+    color: #f05555
+    }
+    .container{
+        width:90%;
+        overflow:hidden;
+        position:relative;
+        margin:auto;
+        margin-top: 15px;
+        background-color: #ddeeff;
+        height:80vh;
+    }
+    .banner{
+        min-height: 40vh;
+        position:relative;
+        background-image: url('bannerbg.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        
+    }
+    .profile-pic{
+        background-color: #ffffff;
+        width: 20vh;
+        height:20vh;
+        border-radius:80px;
+        position:absolute;
+        top: 20vh;
+        left: 3vh;
+         background-image: url('wp.jpg');
+         background-position: center;
+         
+    }
+    
+    #name{
+        padding:0px;
+        margin: 0px;
+        position: relative;
+        top:30vh;
+        left:25vh;
+        font-size:2em;
+        color:#fff;
+        
+    }
+    .post-container{
+        width:90%;
+        margin-top:10vh;
+        margin:auto;
+        box-sizing: border-box;
+        
+    }
+    #post{
+        width:90%;
+        margin:10px auto;
+        box-sizing:border-box;
+    }
+    #post-area{
+        resize:none;
+        width:90%;
+        height: 2.5em;
+        box-sizing:border-box;
+        margin:auto 30px;
+        overflow:hidden;        
+    }
+    .account-post{
+        border:0.2em solid;
+        border-color:#73686a ;
+        margin:0.5em;
+        padding: 0.3em;
+    }
+    .account-name{
+        font-weight:bold;
+    }
